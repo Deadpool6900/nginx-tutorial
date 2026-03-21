@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>nginx · server is live</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="noise"></div>
+
+  <nav class="navbar">
+    <div class="nav-left">
+      <span class="logo-dot"></span>
+      <span class="logo-text">nginx</span>
+    </div>
+    <div class="nav-right">
+      <span class="nav-tag">v1.25.3</span>
+      <span class="status-pill">
+        <span class="pulse"></span>
+        running
+      </span>
+    </div>
+  </nav>
+
+  <main class="hero">
+    <div class="eyebrow">deployment successful</div>
+    <h1 class="headline">
+      Your server<br/>
+      <em>is live.</em>
+    </h1>
+    <p class="subtext">
+      nginx is serving this page. Replace this file to deploy your project.
+    </p>
+
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-icon">⚡</div>
+        <div class="card-label">web root</div>
+        <code class="card-value">/var/www/html</code>
+      </div>
+      <div class="card">
+        <div class="card-icon">⚙</div>
+        <div class="card-label">config</div>
+        <code class="card-value">/etc/nginx/nginx.conf</code>
+      </div>
+      <div class="card">
+        <div class="card-icon">📋</div>
+        <div class="card-label">logs</div>
+        <code class="card-value">/var/log/nginx/</code>
+      </div>
+    </div>
+
+    <div class="terminal">
+      <div class="terminal-header">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="terminal-title">bash</span>
+      </div>
+      <div class="terminal-body">
+        <div class="line"><span class="prompt">$</span> sudo systemctl status nginx</div>
+        <div class="line output">● nginx.service - A high performance web server</div>
+        <div class="line output green-text">     Active: active (running)</div>
+        <div class="line">&nbsp;</div>
+        <div class="line"><span class="prompt">$</span> sudo nginx -t<span class="cursor">▌</span></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <span>nginx tutorial · replace <code>index.html</code> to get started</span>
+  </footer>
+
+</body>
+</html>
