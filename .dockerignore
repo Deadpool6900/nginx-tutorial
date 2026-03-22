@@ -1,0 +1,35 @@
+# Dependencies
+node_modules
+npm-debug.log
+yarn-error.log
+*.log
+
+# Environment & secrets
+.env
+.env.*
+
+# Version control
+.git
+.gitignore
+.gitattributes
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Dev tooling / IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# Test & coverage artifacts
+coverage
+.nyc_output
+__tests__
+
+# Build artifacts (if not needed in image)
+dist
+build
+
+ssl-cert
